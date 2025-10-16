@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flow IDE Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">工程AI助手 · Flow IDE</div>
+      <div class="actions">
+        <button id="newProjectBtn" class="btn">新建项目</button>
+        <button id="saveBtn" class="btn">保存</button>
+        <button id="exportBtn" class="btn">导出Markdown</button>
+      </div>
+    </header>
+    <main class="layout">
+      <aside class="sidebar" id="sidebar"></aside>
+      <section class="content">
+        <div id="stepHeader" class="step-header"></div>
+        <div id="chat" class="chat"></div>
+        <div class="composer">
+          <textarea id="input" placeholder="在此提问当前步骤…" rows="3"></textarea>
+          <button id="sendBtn" class="btn primary">发送</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="plan.js"></script>
+    <script src="app.js"></script>
+  </body>
+  </html>

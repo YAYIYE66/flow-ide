@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>创建工程 · Flow IDE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="hero">
+      <div class="big-title">Flow Work</div>
+      <button id="newProjectBtn" class="btn big-btn">新建项目</button>
+    </main>
+
+    <!-- 窗口1：输入项目名称与概述 -->
+    <div class="modal-backdrop" id="planModal">
+      <div class="modal modal-input">
+        <div class="modal-topbar">
+          <button id="modalBack" class="btn icon-btn">←</button>
+          <div class="brand">新建项目</div>
+          <button id="modalNext" class="btn primary icon-btn">✓</button>
+        </div>
+
+        <div class="modal-content">
+          <div class="form-row">
+            <input id="projectName" class="input input-large" placeholder="项目名称" />
+          </div>
+          <div class="form-row">
+            <textarea id="projectBrief" class="input input-large" rows="6" placeholder="项目概述"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 窗口2：AI生成的思路 + 聊天修改 -->
+    <div class="modal-backdrop" id="aiModal" style="display: none;">
+      <div class="modal modal-ai">
+        <div class="modal-topbar">
+          <button id="aiBack" class="btn icon-btn">←</button>
+          <div class="brand">AI 生成思路</div>
+          <button id="aiConfirm" class="btn primary icon-btn">✓</button>
+        </div>
+
+        <div class="ai-content">
+          <div id="aiSteps" class="ai-steps">
+            <!-- AI生成的步骤将在这里显示 -->
+          </div>
+          
+          <div class="ai-chat">
+            <div id="aiChatHistory" class="chat-history">
+              <!-- 聊天记录 -->
+            </div>
+            <div class="chat-input-bar">
+              <input id="aiChatInput" class="chat-input" placeholder="对AI生成的步骤有什么修改意见..." />
+              <button id="aiSendBtn" class="chat-send-btn">发送</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="start.js?v=2"></script>
+  </body>
+  </html>
